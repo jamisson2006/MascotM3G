@@ -4,7 +4,7 @@ A MascotCapsule v3 implementation for J2ME that rasterizes through **M3G (JSR-18
 Created by **Jamisson Tavares** ([@jamisson2006](https://github.com/jamisson2006)) as a fork of
 [MascotME](https://github.com/rmn20/MascotME) by Roman Lahin and Yury Kharchenko.
 
-> **Status: experimental (0.1.0).** Tested on KEmulator (KEmnn 2.22.1) only, not on real hardware.
+> **Status: experimental (0.1.0).** Tested on KEmulator (KEmnn 2.22.1)
 
 ## Screenshots
 **Deep Abyss 3D** running on MascotM3G, with a character model open in the M3G View:
