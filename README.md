@@ -6,6 +6,15 @@ Created by **Jamisson Tavares** ([@jamisson2006](https://github.com/jamisson2006
 
 > **Status: experimental (0.1.0).** Tested on KEmulator (KEmnn 2.22.1) only, not on real hardware.
 
+## Screenshots
+**Deep Abyss 3D** running on MascotM3G, with a character model open in the M3G View:
+
+![Deep Abyss 3D running in KEmulator next to the M3G View](screenshots/deep-abyss.png)
+
+**Robot Alliance 3D** model mirrored as an M3G `Group`:
+
+![Textured robot model in the KEmulator M3G View](screenshots/robot-alliance-m3g-view.png)
+
 ## Why
 MascotCapsule games normally depend on a native implementation or a software renderer.
 MascotM3G explores a different path: hand rasterization to the M3G API, and expose the models
