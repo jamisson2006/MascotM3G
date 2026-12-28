@@ -44,7 +44,7 @@ Tested on KEmulator (KEmnn 2.22.1).
 |---|---|---|
 | Robot Alliance 3D (240x320) | Yes | Yes |
 | Deep Abyss 3D | Yes | Yes |
-| Honey Cave 3D (176x220) | Converted, result not yet recorded | Not yet recorded |
+| Honey Cave 3D (176x220) | yes |
 
 Game files are not distributed with this project.
 
